@@ -1,4 +1,4 @@
-# Engression for forecasting: next steps
+# Engression: calibration and simple baselines
 
 Follow-up work on the engression book chapter. The chapter's experiments (code, tuning studies,
 results and data) are in
