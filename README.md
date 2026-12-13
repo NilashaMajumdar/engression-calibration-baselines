@@ -25,7 +25,7 @@ This task:
 
 - prepares short-lag, one-step-ahead versions of the malaria, dengue and Mumbai datasets, with fixed
   train/validation/test splits;
-- compares engression with simple, interpretable baselines such as linear quantile regression, to show
+- compares engression with simple, interpretable baselines like linear quantile regression to show
   how much the deep models gain over simple ones.
 
 ## Repository layout
