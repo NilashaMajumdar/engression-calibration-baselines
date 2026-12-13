@@ -1,8 +1,7 @@
 # Task 1: Calibration of the spatial models
 
 **Status: in progress.** A draft report, *Calibration and Recalibration of Spatiotemporal Engression
-Models: Probabilistic PM10 forecasting in Mumbai*, is complete (December 2026). It has not yet been
-reviewed. The notebooks and outputs behind it still need to be added to this folder.
+Models: Probabilistic PM10 forecasting in Mumbai*, is complete (December 2026). The notebooks and outputs behind it still need to be added to this folder.
 
 The Mumbai PM10 experiment in
 [engression-experiments](https://github.com/NilashaMajumdar/engression-experiments/tree/main/multivariate)
@@ -32,13 +31,7 @@ The models and forecasts of the chapter are used unchanged.
 - [ ] Add the notebooks, outputs (tables, figures, metrics) and the report to this folder
 - [ ] Document them following [CONTRIBUTING.md](../CONTRIBUTING.md): setup, contents, environment,
       how to rerun, outputs
-- [ ] Review of the draft report
 - [ ] Possible next steps named in the report: seasonally representative calibration data, adaptive
       conformal inference, station- and lead-time-specific corrections, level-dependent corrections,
       and evaluation over several test origins
 
-## Starting point
-
-The chapter's saved forecasts are in engression-experiments:
-`multivariate/results/forecasts/<model>/{short,long}/H<h>_seed<s>.npy`, with shape
-samples × days × stations.
