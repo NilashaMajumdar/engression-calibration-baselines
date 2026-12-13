@@ -9,7 +9,7 @@ This repository holds the two follow-up tasks that build on them.
 
 | | Task | Folder | Status |
 | --- | --- | --- | --- |
-| 1 | Calibration of the spatial models (Mumbai PM10) | [`calibration/`](calibration/) | Started |
+| 1 | Calibration of the spatial models (Mumbai PM10) | [`calibration/`](calibration/) | 	In progress: draft report done (diagnosis and two recalibration methods); code and review pending |
 | 2 | Comparison with simple baselines (malaria, dengue, Mumbai) | [`baselines/`](baselines/) | Not started |
 
 ### 1. Calibration of the spatial models
